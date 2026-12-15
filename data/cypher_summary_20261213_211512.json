@@ -1,8 +1,0 @@
-{
-  "cypher_file": "../output/neo4j_query_20261213_211512.cypher",
-  "total_entities": 15,
-  "total_relationships": 12,
-  "files_processed": 1,
-  "generation_timestamp": "2026-12-13T21:15:12.016699",
-  "query_length": 4257
-}
