@@ -1,12 +1,12 @@
 {
   "pipeline_status": "completed",
-  "timestamp": "2026-12-23T13:31:00.988237",
+  "timestamp": "2026-12-24T13:38:32.415618",
   "search_location": "Los Angeles, CA",
   "method": "zillow_api_mock-data",
   "successful": true,
   "total_entities": 15,
   "total_relationships": 12,
-  "output_file": "../output/kb_result_20261223_133100.json",
+  "output_file": "../output/kb_result_20261224_133832.json",
   "properties_found": 3,
   "api_used": "mock-data",
   "data": [
